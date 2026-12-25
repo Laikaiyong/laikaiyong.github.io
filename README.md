@@ -1,7 +1,7 @@
-# Vandyck.Linktree Website
+# Find Vandyck
 
-This is a HTML and CSS code for creating an online linktree from scratch.
+My link tree, written in ink. Scroll the wheel and the ink becomes the character for each link.
 
-Please do credit me or inform me if you refered my code or use it, kudos to you if you do so.
+**Open it:** https://laikaiyong.github.io
 
-Have fun coding!
+This repository holds the built page. It uses three.js.
