@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://laikaiyong.github.io/sitemap.xml
+Sitemap: https://links.vandycklai.com/sitemap.xml
